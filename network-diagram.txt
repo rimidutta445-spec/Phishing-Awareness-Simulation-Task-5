@@ -1,0 +1,15 @@
+          USER
+            |
+            v
+      WEB BROWSER
+            |
+            v
+    LOCAL PYTHON SERVER
+        PORT 8000
+            |
+            v
+ PHISHING AWARENESS WEBSITE
+       HTML / CSS / JS
+            |
+            v
+   AWARENESS WARNING MESSAGE
